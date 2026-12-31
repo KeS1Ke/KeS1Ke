@@ -9,11 +9,3 @@
     <img src="https://raw.githubusercontent.com/KeS1Ke/KeS1Ke/output/github-snake.svg" alt="snake" />
   </picture>
 </p>
-
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3d contrib" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KeS1Ke&theme=tokyo-night&hide_border=true&area=true" alt="activity" />
-</p>
