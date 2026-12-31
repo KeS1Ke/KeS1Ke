@@ -4,8 +4,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KeS1Ke/KeS1Ke/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KeS1Ke/KeS1Ke/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/KeS1Ke/KeS1Ke/output/github-snake.svg" alt="snake" />
+    <source media="(prefers-color-scheme: dark)" srcset="./snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./snake.svg" />
+    <img src="./snake.svg" alt="snake" />
   </picture>
 </p>
